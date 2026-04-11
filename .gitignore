@@ -7,7 +7,8 @@ node_modules
 .next
 out
 
-# env
+# env (secretos — nunca versionar)
+.env
 .env*.local
 
 # data (usuarios demo — no versionar)
